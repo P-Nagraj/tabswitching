@@ -1,0 +1,41 @@
+.project-item-container{
+    display: flex;
+    flex-direction: column;
+    width: 339px;
+    background: #ffffff;
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.06);
+    margin: 15px;
+    border-radius: 15px;
+    padding-top: 0.1px;
+    
+}
+.project-item-container:hover{
+    border-bottom: 2px solid blue;
+    border-top: 2px solid rgb(255, 6, 89);
+}
+.project-item-image{
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 5px;
+}
+.project-item-details-container {
+  padding: 32px 24px 32px 24px;
+}
+
+.project-item-title {
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 36px;
+  color: #11619e;
+  margin: 0;
+}
+
+.project-item-description {
+  font-family: 'Roboto';
+  font-size: 17px;
+  line-height: 32px;
+  margin-top: 12px;
+  margin-bottom: 0;
+  color: #4f6277;
+}
